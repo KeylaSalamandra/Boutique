@@ -1,0 +1,53 @@
+.contenedor-menu{
+    display: flex; /*activar menu*/
+    background-color: rgb(219, 44, 196); /*color fondo*/
+    width: 100%; /*ancho*/
+    height: 120px; /*alto*/
+    /*separar los items*/
+    justify-content: space-around;
+    /*centrar items*/
+    align-items: center;
+}
+.enlaces ul{
+    display: flex; /*activar flexbox*/
+    list-style-type: none;
+}
+.enlaces ul li{
+    margin-left: 10px; /*separar a la izquierda*/
+}
+.enlaces ul li a{
+    font-size: 20px; /*tamaño de lecha*/
+    text-decoration: none; /*quitar la linea abajo*/
+    color: white;
+}
+/*efecto cuando pase el raton*/
+.enlaces ul li a:hover{
+color: black;
+border-bottom: 1px solid black;
+}
+.botonos a{
+    padding: 5px 7px; /*relleno*/
+    background-color: black; /*color fondo*/
+    color: white; /*color letra*/
+}
+.botones a:hover{
+    background-color: white;
+    color: black;
+}
+.banner, .nosostros, .productos, .servicios, .contacto{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(226, 43, 186);
+}
+.nosostros{
+    background-color: blue;
+}
+.productos{
+    background-color: yellow;
+}
+.servicios{
+    background-color: green;
+}
+.contacto{
+    background-color: o;
+}
